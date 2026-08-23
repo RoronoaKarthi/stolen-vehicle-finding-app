@@ -1,0 +1,20 @@
+# Data & runtime artifacts
+data/
+*.csv
+test_image.jpg
+test_result.jpg
+
+# Model weights (auto-downloaded, don't commit)
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
